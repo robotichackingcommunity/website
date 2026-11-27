@@ -185,6 +185,36 @@
     },
     {
       "@type": "NewsArticle",
+      "@id": "https://robotichackingcommunity.com/news-and-updates/rhc-launches-physical-ai-vulnerability-database.html#article",
+      "headline": "Nearly Four in Five Assessed Physical AI Vulnerabilities Require No Physical Access, New Database Finds",
+      "description": "Robotic Hacking Community launches an open physical AI vulnerability database linking public disclosures to system context and invites researchers to contribute evidence and corrections.",
+      "articleBody": "DETROIT, December 2, 2026 —The Robotic Hacking Community (RHC) today launched the open, community-led Physical AI vulnerability database with an analysis of data available as of November 16, 2026. The analysis found that 897 of 1,134 records (79.1%) with attack-vector data from the Common Vulnerability Scoring System (CVSS) were classified as Network or Adjacent. These attack paths do not require direct physical access to the vulnerable component. The database connects public disclosures concerning robots and supporting technologies with affected components, attack paths, mitigations, and potential physical consequences, helping researchers and product teams identify relevant issues to investigate. Adjacent access may require wireless proximity, access to the same local network, or entry into a restricted network domain. Successful exploitation depends on each vulnerability’s conditions. VicOne contributed research, enrichment of publicly disclosed vulnerability records, and technical support to the initial release. Records retain references and attribution to the original research. The launch dataset contains 1,135 distinct CVE records covering robots, drones, and shared technologies, including robotics middleware, firmware, companion applications, and AI infrastructure. Of these, 1,134 include CVSS attack-vector data. The dataset includes 255 robotics records and 880 AI infrastructure records. The analysis also identified: Nearly two-thirds of robotics vulnerabilities could be exploited over a network without privileges or user interaction. Of the 255 robotics records, 167 (65.5%) combine a Network or Adjacent attack vector with no privilege or user-interaction requirement under CVSS, compared with 32.1% of AI infrastructure records. Fewer than half of robotics vulnerabilities had confirmed patch evidence, compared with nine in ten AI infrastructure records. At the time of analysis, 127 of 255 robotics records (49.8%) had confirmed patch evidence, compared with 90.0% of AI infrastructure records. Analysis identified potentially serious physical safety impacts in nearly one-third of robotics records. Of the 255 robotics records, 81 (31.8%) were assessed as having potential high or critical physical safety impacts. These assessments are analytical interpretations, not verified exploit demonstrations. Figure: Network and Adjacent attack vectors account for 897 of 1,134 assessed records (79.1%) in the RHC Physical AI Vulnerability Database. Data as of November 16, 2026. Together, the findings highlight why robot makers need to understand how vulnerabilities relate to their systems, what access exploitation requires, and which protections are available. UniPwn illustrates why system context matters. The publicly disclosed research documented an attack path through a Bluetooth Low Energy (BLE) interface used to configure Wi-Fi on affected Unitree robots. Although the command-injection flaw involved Wi-Fi configuration, the entry point was BLE. Understanding that distinction helps teams identify which interface needs protection and what access an attacker requires. “A vulnerability’s severity level alone cannot tell a robot maker what it means for a deployed system,” said Aaron Luo, co-founder of the Robotic Hacking Community. “Teams need to know which components are affected, what access an attacker needs, and what mitigations are available. Our database brings that context together to guide further investigation and testing.” Each entry brings together source references, affected products, attack-path analysis, and mitigation information. This context supports investigation and testing of relevant risks. Potential physical consequences are presented as analysis to be examined against the available evidence. RHC invites threat researchers, robot developers, and security practitioners to contribute publicly disclosed findings, affected-version details, mitigation updates, and corrections through GitHub. Contributions can strengthen an existing analysis or provide evidence that an assumed attack path does not apply. Submissions are reviewed by the Robotic Hacking Community, and contributors are credited for additions and improvements. The RHC Physical AI Vulnerability Database accepts publicly disclosed vulnerabilities only. New findings should first follow coordinated disclosure with the affected vendor. RHC’s Physical AI Vulnerability Database is available at https://robotichackingcommunity.com/physical-ai-vulnerability-database.html . Its data, methodology, governance, and contribution guidelines are available at https://github.com/robotichackingcommunity/PA_VD . About Robotic Hacking Community Robotic Hacking Community (RHC) is a community-driven initiative advancing cybersecurity research for robots and Physical AI systems. Through hands-on challenges, workshops, shared research, and open resources, RHC brings together security researchers, robot makers and developers to investigate vulnerabilities and understand how cyberattacks can affect machine behavior in the physical world. Its activities include technical programs at DEF CON 34, encouraging participants to share evidence and build on each other’s findings. For more information, visit robotichackingcommunity.com .",
+      "articleSection": "Press Release",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "Robotic Hacking Community",
+        "url": "https://robotichackingcommunity.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Robotic Hacking Community",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://robotichackingcommunity.com/images/og-image.png"
+        }
+      },
+      "image": "https://robotichackingcommunity.com/images/news/physical-ai-vulnerability-database-attack-vectors.jpg",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://robotichackingcommunity.com/news-and-updates/rhc-launches-physical-ai-vulnerability-database.html"
+      },
+      "url": "https://robotichackingcommunity.com/news-and-updates/rhc-launches-physical-ai-vulnerability-database.html"
+    },
+    {
+      "@type": "NewsArticle",
       "@id": "https://robotichackingcommunity.com/news-and-updates/news-and-updates.html#vicone-turns-def-con-34-robot-hacking-research-into-free-nvidia-isaac-sim-extension",
       "headline": "VicOne Turns DEF CON 34 Robot Hacking Research into Free NVIDIA Isaac Sim Extension",
       "description": "The VicOne Radeis Extension for NVIDIA Isaac Sim lets robotics teams test cyber-safety attack scenarios against their own robot models before deployment.",
@@ -308,6 +338,21 @@
   <div class="press-label">Latest News</div>
 
   <!-- NEWEST FIRST: insert new press items directly below this line, above older entries -->
+
+  <article class="press-item" id="rhc-launches-physical-ai-vulnerability-database">
+    <div class="press-meta">
+      <time class="press-date" datetime="2026-12-02">December 2, 2026</time>
+      <span class="press-source">Press Release</span>
+    </div>
+    <h2 class="press-headline">Nearly Four in Five Assessed Physical AI Vulnerabilities Require No Physical Access, New Database Finds</h2>
+    <div class="press-subheading">Robotic Hacking Community launches an open physical AI vulnerability database linking public disclosures to system context and invites researchers to contribute evidence and corrections.</div>
+    <div class="press-body">
+      <p>The Robotic Hacking Community (RHC) today launched the <strong>open, community-led Physical AI vulnerability database</strong> with an analysis of data available as of November 16, 2026. The analysis found that 897 of 1,134 records (79.1%) with attack-vector data from the Common Vulnerability Scoring System (CVSS) were classified as Network or Adjacent. These attack paths do not require direct physical access to the vulnerable component.</p>
+      <p><a href="rhc-launches-physical-ai-vulnerability-database.html" class="press-link">Read the full news and update &rarr;</a></p>
+    </div>
+    <div class="press-byline">Source: Robotic Hacking Community</div>
+  </article>
+
 
   <article class="press-item" id="can-a-robot-do-everything-right-and-still-be-unsafe">
     <div class="press-meta">

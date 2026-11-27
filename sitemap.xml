@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://robotichackingcommunity.com/news-and-updates/news-and-updates.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -77,5 +77,11 @@
     <lastmod>2026-09-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://robotichackingcommunity.com/news-and-updates/rhc-launches-physical-ai-vulnerability-database.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
